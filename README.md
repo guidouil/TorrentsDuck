@@ -1,5 +1,7 @@
 # Torrents Duck 🦆
 
+__ This is deprecated, please use [TorrentsDuck2](https://github.com/guidouil/TorrentsDuck2) 🦆__
+
 A multi users bittorrents clients that quacks
 
 ⚠️ *Currently in alpha stage* ⚠️
